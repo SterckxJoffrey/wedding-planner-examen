@@ -42,6 +42,7 @@ Bootstrap 5	UI styling
 
 
 ⚙️ Installation
+
 1. Cloner le projet
 git clone <repo-url>
 cd wedding_planner
@@ -58,13 +59,16 @@ JWT_SECRET=<secret_key>
 3. Frontend
 cd client
 npm install
+
 ▶️ Lancer le projet
+
 Backend
 npm start
 
 Serveur :
 
 http://localhost:3001
+
 Frontend
 cd client
 npm run dev
@@ -72,6 +76,8 @@ npm run dev
 Frontend :
 
 http://localhost:5173
+
+
 📡 API Routes (Tasks)
 Method	Route	Description
 GET	/api/tasks	Liste des tâches
