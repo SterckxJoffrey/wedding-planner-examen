@@ -12,7 +12,7 @@ function Navbar() {
   };
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-danger px-4">
+    <nav className="navbar navbar-expand-lg navbar-dark bg-primary px-4">
       <div className="w-100 d-flex align-items-center">
         <Link className="navbar-brand fw-bold" to="/weddings">
           Wedding Planner
@@ -26,6 +26,9 @@ function Navbar() {
               </Link>
               <Link className="btn btn-outline-light btn-sm" to="/weddings/new">
                 + Mariage
+              </Link>
+              <Link className="btn btn-outline-light btn-sm" to="/tasks">
+                Taches
               </Link>
               <button className="btn btn-light btn-sm" onClick={handleLogout}>
                 Déconnexion

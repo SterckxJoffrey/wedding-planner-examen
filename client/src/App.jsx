@@ -7,6 +7,7 @@ import WeddingList from './pages/WeddingList'
 import AddWedding from './pages/AddWedding'
 import AddGuest from './pages/AddGuest'
 import AddVendor from './pages/AddVendor'
+import TaskList from "./pages/TaskList";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
           <Route path="/weddings/new" element={<PrivateRoute><AddWedding /></PrivateRoute>} />
           <Route path="/weddings/:id/guests/new" element={<PrivateRoute><AddGuest /></PrivateRoute>} />
           <Route path="/weddings/:id/vendors/new" element={<PrivateRoute><AddVendor /></PrivateRoute>} />
+          <Route path="/tasks" element={<PrivateRoute><TaskList /></PrivateRoute>} />
         </Routes>
       </div>
     </>
