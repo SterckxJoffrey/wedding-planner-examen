@@ -20,6 +20,7 @@ app.use('/api/weddings', require('./routes/weddingRoutes'));
 app.use('/api/guests', require('./routes/guestRoutes'));
 app.use('/api/vendors', require('./routes/vendorRoutes'));
 app.use('/api/budgets', require('./routes/budgetRoutes'));
+app.use("/api/tasks", require('./routes/taskRoutes'));
 
 // Lancement du serveur
 const PORT = process.env.PORT || 3001;
