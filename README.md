@@ -87,17 +87,31 @@ DELETE	/api/tasks/:id	Supprimer une tâche
 
 ## 📸 Screenshot
 
+Task page
+
 ![task pages](Screenshots/task_page.png)
+
+Db tables in Db compass
 
 ![Db tables](Screenshots/db_tables.png)
 
+Db task tables in Db compass
+
 ![Db task tables](Screenshots/db_task_table.png)
+
+Delete request in Bruno
 
 ![Delete request](Screenshots/delete_request.png)
 
+Put request in Bruno
+
 ![Put request](Screenshots/put_request.png)
 
+Post request in Bruno
+
 ![Post request](Screenshots/post_request.png)
+
+Creating and editing new task 
 
 ![New task](Screenshots/new_task.png)
 
